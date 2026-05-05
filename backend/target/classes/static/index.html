@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPU 温度监控</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+    <h1>PC 硬件温度实时监控</h1>
+    <div class="card">
+        <div class="card-label">当前 CPU 温度</div>
+        <div id="cpuTempValue" class="temp-value">--℃</div>
+        <div id="statusText" class="status-text">正在读取数据...</div>
+        <button id="enableOhmButton" class="action-button">启用 OHM 远程 Web Server</button>
+        <div id="enableStatusText" class="status-text"></div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
